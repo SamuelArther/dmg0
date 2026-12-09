@@ -9,7 +9,8 @@ and NUS0 (N64).
 
 The same rules as the rest of the family: our own code, accuracy proven by testing, and stable enough to trust.
 
-Work in progress.
+Planned: nothing runs yet, the code here is only an empty placeholder. Its status and test scores live in
+[status.json](status.json).
 
 ## How it's made
 
